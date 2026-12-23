@@ -29,7 +29,7 @@
     "@prisma/client-runtime-utils": "^7.10.1",
     "@upstash/redis": "^1.41.0",
     "argon2": "^0.45.2",
-    "hono": "^4.13.18",
+    "hono": "^4.13.26",
     "ical-generator": "^11.1.3",
     "resend": "^6.38.1",
     "zod": "^4.6.7"
